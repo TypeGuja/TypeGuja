@@ -25,14 +25,14 @@
   <rect x="0.5" y="0.5" rx="6" width="494" height="291" class="bg"/>
   <text class="h" x="25" y="38">Top repositories</text>
   <g class="f" style="animation-delay:150ms" transform="translate(25, 72)">
-    <text class="v" x="0" y="0">Desktop-ponies-2-</text>
-    <text class="sub" x="0" y="17">Rust version Desktop ponies</text>
+    <text class="v" x="0" y="0">AlKAsH3D-Engine</text>
+    <text class="sub" x="0" y="17">an engine for creating 3D RTX games in Rust (+python)</text>
     <circle cx="340" cy="-4" r="5" fill="#dea584"/><text class="sub" x="350" y="0">Rust</text>
     <text class="cap" x="445" y="0" text-anchor="end">★ 2</text>
   </g>
   <g class="f" style="animation-delay:250ms" transform="translate(25, 116)">
-    <text class="v" x="0" y="0">AlKAsH3D-Engine</text>
-    <text class="sub" x="0" y="17">an engine for creating 3D RTX games in Rust (+python)</text>
+    <text class="v" x="0" y="0">Desktop-ponies-2-</text>
+    <text class="sub" x="0" y="17">Rust version Desktop ponies</text>
     <circle cx="340" cy="-4" r="5" fill="#dea584"/><text class="sub" x="350" y="0">Rust</text>
     <text class="cap" x="445" y="0" text-anchor="end">★ 2</text>
   </g>
