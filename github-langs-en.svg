@@ -25,11 +25,11 @@
   <rect x="0.5" y="0.5" rx="6" width="494" height="291" class="bg"/>
   <text class="h" x="25" y="38">Most used languages</text>
   <clipPath id="b"><rect x="25" y="58" width="445" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#b)"><rect x="25.00" y="58" width="354.79" height="10" fill="#dea584"/><rect x="379.79" y="58" width="28.49" height="10" fill="#b07219"/><rect x="408.29" y="58" width="21.27" height="10" fill="#f1e05a"/><rect x="429.56" y="58" width="16.57" height="10" fill="#4d41b1"/><rect x="446.12" y="58" width="9.12" height="10" fill="#3572A5"/><rect x="455.24" y="58" width="7.68" height="10" fill="#aace60"/><rect x="462.92" y="58" width="2.33" height="10" fill="#000080"/><rect x="465.26" y="58" width="2.23" height="10" fill="#663399"/><rect x="467.48" y="58" width="2.52" height="10" fill="#9198a1"/></g>
+  <g clip-path="url(#b)"><rect x="25.00" y="58" width="355.03" height="10" fill="#dea584"/><rect x="380.03" y="58" width="28.41" height="10" fill="#b07219"/><rect x="408.44" y="58" width="21.21" height="10" fill="#f1e05a"/><rect x="429.65" y="58" width="16.52" height="10" fill="#4d41b1"/><rect x="446.17" y="58" width="9.11" height="10" fill="#3572A5"/><rect x="455.29" y="58" width="7.66" height="10" fill="#aace60"/><rect x="462.94" y="58" width="2.33" height="10" fill="#000080"/><rect x="465.27" y="58" width="2.22" height="10" fill="#663399"/><rect x="467.49" y="58" width="2.51" height="10" fill="#9198a1"/></g>
   <g class="f" style="animation-delay:150ms" transform="translate(25, 100)">
     <circle cx="6" cy="-4" r="6" fill="#dea584"/>
     <text class="k" x="20" y="0">Rust</text>
-    <text class="v" x="210" y="0" text-anchor="end">79.7%</text>
+    <text class="v" x="210" y="0" text-anchor="end">79.8%</text>
     <text class="sub" x="20" y="16">8.1 MB · 8 repos</text>
   </g>
   <g class="f" style="animation-delay:240ms" transform="translate(260, 100)">
